@@ -241,7 +241,7 @@ Stars on 20 December 2026, three days after the release.
 - [rpui](https://github.com/avias8/rpui) - A GPUI-style UI toolkit written from scratch in Rattle with no foreign code: a signed-distance-field rasterizer, text from a glyph atlas, buttons, checkboxes and text inputs. Early.
 - [pocket-snake](https://github.com/Ticklect/pocket-snake) - Snake with its rules in `.rt` files in the Rust dialect. The playable build compiles them with rustc to WebAssembly; its README says the native Rattle build and the proof check are untested.
 - [evenstep](https://github.com/ngomes82/evenstep) - The start of a deterministic 2D physics engine: one step function with a contract, a replay test and a Dockerfile pinned to the upstream commit.
-- [ratshade](https://github.com/ay27/ratshade) - A 1.69 MiB static x86-64 Linux 3D renderer for `.obj`, `.ply`, `.stl`, glTF, `.blend` and binary `.fbx`: up to 6x faster and 54.6-84.7% less peak RAM than Blender Cycles CPU, with all 7 crates proved in AnTT (no custom axioms).
+- [ratshade](https://github.com/ay27/ratshade) - A headless renderer that turns `.obj`, `.ply`, `.stl`, glTF, `.blend` and binary `.fbx` meshes into diagnostic PNGs, in one 1.69 MiB static Linux binary. Its README reports every crate built with proofs on and no axioms, a shader compiler proved to keep the shader's meaning, and renders up to 6 times faster than headless Blender Cycles with up to 85% less peak memory; the renders and file formats are tested, not proved. Unofficial.
 
 ### Emulators, operating systems and hardware
 
